@@ -1,0 +1,8 @@
+
+{
+  "name": "Lumina Resort POS",
+  "description": "A premium, high-performance POS system designed for luxury resorts, featuring unified guest billing, real-time inventory, and AI-driven business insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
