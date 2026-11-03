@@ -1,7 +1,6 @@
 
 import React from 'react';
 import { ShoppingCart, Plus, Minus, Search, CreditCard, Wallet, UserCircle, Trash2 } from 'lucide-react';
-// Fix: MOCK_PRODUCTS and MOCK_GUESTS are defined in constants.tsx, not types.ts
 import { Product, OrderItem, View } from '../types';
 import { MOCK_PRODUCTS } from '../constants';
 

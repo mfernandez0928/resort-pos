@@ -1,19 +1,41 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Lumina Resort POS
 
-# Run and deploy your AI Studio app
+A point-of-sale system for resorts. Staff can take orders, charge them to a
+guest's room, track inventory and review daily sales from a single dashboard.
 
-This contains everything you need to run your app locally.
+**Live:** https://resort-pos.vercel.app
 
-View your app in AI Studio: https://ai.studio/apps/temp/1
+## Features
 
-## Run Locally
+- Order interface for restaurant, bar and amenity items
+- Unified guest billing: charge orders to a room or settle directly
+- Guest profiles with stay details and running balance
+- Real-time inventory levels
+- Sales dashboard with charts and business insights
 
-**Prerequisites:**  Node.js
+## Tech Stack
 
+- React 19 + TypeScript
+- Vite
+- Recharts
+- Lucide icons
 
-1. Install dependencies:
-   `npm install`
-2. Run the app:
-   `npm run dev`
+## Getting Started
+
+```bash
+npm install
+npm run dev
+```
+
+Create a `.env.local` file for the insights panel:
+
+```
+GEMINI_API_KEY=your_api_key
+```
+
+## Build
+
+```bash
+npm run build
+npm run preview
+```
